@@ -1,0 +1,2 @@
+- [**Geeks for Geeks**, a computer science portal for geeks](http://www.geeksforgeeks.org/) - Extensive resource for Tech Interview prep, including practice quizzes on Computer Science theory and fundamentals. 
+- [Beehyve](https://www.beehyve.io) - Tech career coaching that currently offers free resume review and career prep guidance 1:1. 
