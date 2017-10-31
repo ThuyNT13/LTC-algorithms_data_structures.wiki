@@ -1,5 +1,7 @@
 [**CodeFights**](https://codefights.com) - competing against a bot! Great for beginners
+
 [**CodeWars**](https://www.codewars.com) - 
+
 [**HackerRank**](https://www.hackerrank.com) - 
 
 [**Leet Code**](https://leetcode.com/problemset/algorithms/) - geared towards interviewing but levels of challenge difficulty range from Easy to Hard. Premium subscribers can get [mock interviews](https://leetcode.com/mockinterview/) utilizing questions for companies like Google or Facebook.
