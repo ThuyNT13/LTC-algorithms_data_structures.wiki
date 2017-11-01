@@ -1,4 +1,4 @@
-[**CodeFights**](https://codefights.com) - competing against a bot! Great for beginners and those who love graphic interfaces.
+[**CodeFights**](https://codefights.com) - competing against a bot and earn coins that you can exchange for ! Great for beginners and those who love graphic interfaces. There's a study plan that focuses specifically on [Interview Practice](https://codefights.com/interview-practice). 
 
 [**HackerRank**](https://www.hackerrank.com) - Author of *Cracking the Coding Interview*, Gayle Laakmann McDowell, put together some videos for HackerRank, going over some of the problems from the book. Clear and to the point. 
 
